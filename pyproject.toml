@@ -15,4 +15,6 @@ ignore = ["E501", "B008"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
-markers = ["integration: needs PostgreSQL and Redis"]
+markers = ["integration: needs PostgreSQL and Redis"] 
+[tool.vercel]
+entrypoint = "app.api.main:app"
